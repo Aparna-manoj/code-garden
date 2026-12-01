@@ -9,11 +9,11 @@ An interactive, gamified web application built with **Python** and **Streamlit**
 
 ## Run Locally in VS Code
 1. Clone or download this repository and open the folder in VS Code (`File > Open Folder`).
-2. Open a terminal (`Terminal > New Terminal`) and install the dependencies:
-   ```bash
-   pip install -r requirements.txt
+2. Open a terminal (`Terminal > New Terminal`) and run `pip install -r requirements.txt`.
+3. Start the app using `py -m streamlit run app.py` on Windows (or `python3 -m streamlit run app.py` on macOS/Linux).
+4. Create an account and log in to begin. Press `Ctrl + C` in the terminal to stop the app.
 
-## Learning order sources
+## Learning Order & References
 - Python Tutorial: https://docs.python.org/3.13/tutorial/index.html
 - SQLBolt lesson order: https://sqlbolt.com/lesson/select_queries_order_of_execution
 - SQLite quirks: https://www.sqlite.org/quirks.html
